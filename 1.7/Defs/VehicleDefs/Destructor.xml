@@ -506,7 +506,7 @@
 		<thingClass>Projectile_Explosive</thingClass>
 		<!--<altitudeLayer>MoteOverhead</altitudeLayer>-->
 		<graphicData>
-			<texPath>Things/Projectiles/autocannon_shell</texPath>
+			<texPath>Things/Projectiles/BEWH_AutocannonShell</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(3,3)</drawSize>
 		</graphicData>

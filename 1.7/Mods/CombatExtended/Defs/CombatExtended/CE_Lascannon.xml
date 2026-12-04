@@ -41,7 +41,7 @@
 		<defName>BEWH_Ammo_NcfcLascannonPowerPack</defName>
 		<label>lascannon power pack</label>
 		<graphicData>
-			<texPath>Shells/LascannonAmmo/NCFC_lascannon_ammo</texPath>
+			<texPath>Things/Ammo/Lascannon/BEWH_LascannonAmmo</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>

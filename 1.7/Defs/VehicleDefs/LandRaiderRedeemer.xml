@@ -470,8 +470,8 @@
 		<label>Flamestorm cannon's flame</label>
 		<thingClass>VEF.Weapons.FlamethrowProjectile</thingClass>
 		<graphicData>
-			<texPath>Things/Projectiles/Firestorm_In</texPath>
-			<texPathFadeOut>Things/Projectiles/Firestorm_Out</texPathFadeOut>
+			<texPath>Things/Projectiles/BEWH_Firestorm_In</texPath>
+			<texPathFadeOut>Things/Projectiles/BEWH_Firestorm_Out</texPathFadeOut>
 			<shaderType>MoteGlow</shaderType>
 		</graphicData>
 		<projectile>

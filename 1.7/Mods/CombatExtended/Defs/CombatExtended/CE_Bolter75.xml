@@ -44,7 +44,7 @@
 		<defName>BEWH_Ammo_NCFCBolter75_Standard</defName>
 		<label>.75 cal vehicle bolter shell (Standard)</label>
 		<graphicData>
-			<texPath>Shells/Bolter/Standard</texPath>
+			<texPath>Things/Ammo/Bolter/Standard</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -58,7 +58,7 @@
 		<defName>BEWH_Ammo_NCFCBolter75_Inferno</defName>
 		<label>.75 cal vehicle bolter shell (Inferno)</label>
 		<graphicData>
-			<texPath>Shells/Bolter/Inferno</texPath>
+			<texPath>Things/Ammo/Bolter/Inferno</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -72,7 +72,7 @@
 		<defName>BEWH_Ammo_NCFCBolter75_MetalStorm</defName>
 		<label>.75 cal vehicle bolter shell (Metal Storm)</label>
 		<graphicData>
-			<texPath>Shells/Bolter/MetalStorm</texPath>
+			<texPath>Things/Ammo/Bolter/MetalStorm</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -86,7 +86,7 @@
 		<defName>BEWH_Ammo_NCFCBolter75_Kraken</defName>
 		<label>.75 cal vehicle bolter shell (Kraken)</label>
 		<graphicData>
-			<texPath>Shells/Bolter/Kraken</texPath>
+			<texPath>Things/Ammo/Bolter/Kraken</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -107,7 +107,7 @@
 		<defName>BEWH_Ammo_NCFCBolter75_Tempest</defName>
 		<label>.75 cal vehicle bolter shell (Tempest)</label>
 		<graphicData>
-			<texPath>Shells/Bolter/Tempest</texPath>
+			<texPath>Things/Ammo/Bolter/Tempest</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>

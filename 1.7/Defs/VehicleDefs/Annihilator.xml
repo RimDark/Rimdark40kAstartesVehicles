@@ -572,7 +572,7 @@
 		<thingClass>Projectile_Explosive</thingClass>
 		<!--<altitudeLayer>MoteOverhead</altitudeLayer>-->
 		<graphicData>
-			<texPath>Things/Projectiles/Shot_LasCannon</texPath>
+			<texPath>Things/Projectiles/BEWH_LascannonShot</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(2,2)</drawSize>
 		</graphicData>

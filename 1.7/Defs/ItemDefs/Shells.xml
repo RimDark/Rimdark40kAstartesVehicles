@@ -5,7 +5,7 @@
     <defName>BEWH_Missiles</defName>
     <label>missiles</label>
     <parent>Manufactured</parent>
-    <iconPath>Shells/GF40KheMissile/GF40K_HE_rocket_a</iconPath>
+    <iconPath>Things/Ammo/Missile/HE/BEWH_HERocket_a</iconPath>
     <resourceReadoutRoot>true</resourceReadoutRoot>
   </ThingCategoryDef>
 
@@ -57,7 +57,7 @@
     <description>Vengeance missiles are the standard warheads used by the Whirlwind. The Vengeance missile is a high explosive missile containing a proximity fuse, which detonates the missile close to the target, scattering deadly shrapnel over the entire area.</description>
     <possessionCount>1</possessionCount>
     <graphicData>
-      <texPath>Shells/GF40KheMissile</texPath>
+      <texPath>Things/Ammo/Missile/HE</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <comps>
@@ -94,7 +94,7 @@
     <thingClass>Projectile_Explosive</thingClass>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <graphicData>
-      <texPath>Things/Projectiles/GF40K_HE_rocket</texPath>
+      <texPath>Things/Projectiles/BEWH_HERocket</texPath>
       <drawSize>(1,1)</drawSize>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
@@ -121,7 +121,7 @@
     <description>Instead of a fragmentation charge, incendiary Castellan missiles are equipped with a volatile chemical warhead that covers the target area in scorching flames. This type of a missile is commonly used against enemies inside structures that are protected from fragmentation blasts. Even if the enemies inside the attacked structure are not burned to death, most will succumb to the after vapors, which kill them from the inside out.</description>
     <possessionCount>2</possessionCount>
     <graphicData>
-      <texPath>Shells/GF40KincMissile</texPath>
+      <texPath>Things/Ammo/Missile/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <comps>
@@ -158,7 +158,7 @@
     <thingClass>Projectile_Explosive</thingClass>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <graphicData>
-      <texPath>Things/Projectiles/GF40K_INC_rocket</texPath>
+      <texPath>Things/Projectiles/BEWH_IncendiaryRocket</texPath>
       <drawSize>(1,1)</drawSize>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
@@ -218,7 +218,7 @@
     <description>Castellan Missiles are defensive projectiles equipped with a unique warhead that scatters small bomblets across a designated target area. This allows Imperial forces to establish makeshift minefields rapidly and without exposing themselves to unnecessary danger.</description>
     <possessionCount>2</possessionCount>
     <graphicData>
-      <texPath>Shells/GF40KmineMissile</texPath>
+      <texPath>Things/Ammo/Missile/Minefield</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <comps>
@@ -257,7 +257,7 @@
     <label>Castellan missile</label>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <graphicData>
-      <texPath>Things/Projectiles/GF40K_Minefield_rocket</texPath>
+      <texPath>Things/Projectiles/BEWH_MinefieldRocket</texPath>
       <drawSize>(1.2,1.2)</drawSize>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>TransparentPostLight</shaderType>
@@ -286,7 +286,7 @@
     <thingClass>Projectile_Explosive</thingClass>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <graphicData>
-      <texPath>Things/Projectiles/landmine_airborne</texPath>
+      <texPath>Things/Projectiles/BEWH_LandmineAirborne</texPath>
       <drawSize>(0.7,0.7)</drawSize>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
@@ -318,7 +318,7 @@
     <label>Castellan bomblet</label>
     <description>A small mine-like bomblet, commonly found in minefields deployed by a Castellan missile.</description>
     <graphicData>
-      <texPath>Things/Projectiles/Landmines</texPath>
+      <texPath>Things/Projectiles/BEWH_Landmines</texPath>
       <graphicClass>Graphic_Random</graphicClass>
     </graphicData>
     <tickerType>Normal</tickerType>
