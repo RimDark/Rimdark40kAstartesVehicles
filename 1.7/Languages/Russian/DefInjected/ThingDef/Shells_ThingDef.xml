@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: high-explosive Vengeance missile -->
+  <BEWH_HE_Rocket.label>ракета «Возмездие»</BEWH_HE_Rocket.label>
+  <!-- EN: Vengeance missiles are the standard warheads used by the Whirlwind. The Vengeance missile is a high explosive missile containing a proximity fuse, which detonates the missile close to the target, scattering deadly shrapnel over the entire area. -->
+  <BEWH_HE_Rocket.description>Ракеты «Возмездие» (Vengeance) — это стандартные боеголовки, используемые САУ «Вихрь» (Whirlwind). Эта ракета снабжена осколочным снарядом с бесконтактным детонатором, который срабатывает вблизи цели, осыпая всё вокруг смертоносными осколками.</BEWH_HE_Rocket.description>
+  <!-- EN: Vengeance missile -->
+  <BEWH_Whirlwind_projectile_HE.label>ракета «Возмездие»</BEWH_Whirlwind_projectile_HE.label>
+  
+  
+  <!-- EN: incendiary Castellan missile -->
+  <BEWH_INC_Rocket.label>зажигательная ракета «Кастелян»</BEWH_INC_Rocket.label>
+  <!-- EN: Instead of a fragmentation charge, incendiary Castellan missiles are equipped with a volatile chemical warhead that covers the target area in scorching flames. This type of a missile is commonly used against enemies inside structures that are protected from fragmentation blasts. Even if the enemies inside the attacked structure are not burned to death, most will succumb to the after vapors, which kill them from the inside out. -->
+  <BEWH_INC_Rocket.description>Вместо осколочного заряда зажигательные ракеты «Кастелян» оснащены боеголовкой с легковоспламеняющейся химической смесью, которая окутывает целевую область испепеляющим пламенем. Этот тип ракет обычно используется против врагов, находящихся в хорошо защищённых строениях. Даже если враги внутри атакованного строения не сгорят заживо, большинство из них погибнет под воздействием жгучих химических паров.</BEWH_INC_Rocket.description>
+  <!-- EN: incendiary Castellan missile -->
+  <BEWH_Whirlwind_projectile_INC.label>зажигательная ракета «Кастелян»</BEWH_Whirlwind_projectile_INC.label>
+  <!-- EN: puddle of volatile chemicals -->
+  <BEWH_Thing_ToxGasRelease.label>лужа горючих химикатов</BEWH_Thing_ToxGasRelease.label>
+
+  
+  <!-- EN: deployer Castellan missile -->
+  <BEWH_Minefield_Rocket.label>ракета-развёртыватель «Кастелян»</BEWH_Minefield_Rocket.label>
+  <!-- EN: Castellan Missiles are defensive projectiles equipped with a unique warhead that scatters small bomblets across a designated target area. This allows Imperial forces to establish makeshift minefields rapidly and without exposing themselves to unnecessary danger. -->
+  <BEWH_Minefield_Rocket.description>Ракеты «Кастелян» — это оборонительные снаряды, оснащённые уникальной боеголовкой, которая разбрасывает небольшие бомбы в заданной области. Это позволяет быстро создавать импровизированные минные поля, не подвергая личный состав неоправданному риску.</BEWH_Minefield_Rocket.description>
+  <!-- EN: Castellan missile -->
+  <BEWH_Projectile_Shrapnel.label>ракета «Кастелян»</BEWH_Projectile_Shrapnel.label>
+  
+  <!-- EN: Castellan bomblet -->
+  <BEWH_Whirlwind_projectile_minefield.label>бомбовый снаряд «Кастелян»</BEWH_Whirlwind_projectile_minefield.label>
+  <!-- EN: Castellan bomblet -->
+  <BEWH_Whirlwind_landmine.label>бомбовый снаряд «Кастелян»</BEWH_Whirlwind_landmine.label>
+  <!-- EN: A small mine-like bomblet, commonly found in minefields deployed by a Castellan missile. -->
+  <BEWH_Whirlwind_landmine.description>Небольшой, похожий на мину бомбовый снаряд, выпущенный ракетой «Кастелян».</BEWH_Whirlwind_landmine.description>
+</LanguageData>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- EN: Land Raider -->
+  <BEWH_LandRaider.label>«Лендрейдер»</BEWH_LandRaider.label>
+  <!-- EN: The Land Raider is a heavily armored personnel carrier primarily used by the Space Marines, but also utilized by the Adeptus Mechanicus, Inquisition, and certain influential Rogue Traders.\nOften referred as a 'Mobile Fortress', Land Raiders serve as a mobile command center. This particular pattern is equipped with a twin-linked Heavy Bolter to eliminate enemy troops along with two sponson-mounted twin-linked Lascannons for annihilating heavily armored vehicles.\n\nEvery Land Raider comes with an automated control system known as the Machine Spirit. The Machine Spirit supports the crew in operating the vehicle, and in case of emergencies, it can control the vehicle independently.\n\n&lt;color=#ffd75d&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Personnel x6\n&lt;color=#ffd75d&gt;Armament:&lt;/color&gt; Twin-linked Heavy Bolters x1, Twin-linked Godhammer pattern Lascannons x2\n&lt;color=#ffd75d&gt;Fuel type:&lt;/color&gt; Chemfuel\n\nThe armament of this vehicle can be equipped with the following types of ammunition: -->
+  <BEWH_LandRaider.description>Этот тяжелобронированный транспортёр преимущественно используется Адептус Астартес, но также иногда применяется Адептус Механикус, Инквизицией и некоторыми влиятельными вольными торговцами.\nЧасто называемые передвижными крепостями, «Лендрейдеры» служат в качестве мобильного командного центра. Данная модель оснащена спаренными тяжёлыми болтерами для уничтожения вражеских войск, а также двумя спаренными лазпушками для поражения тяжелобронированной техники.\n\nКаждый «Лендрейдер» оснащён мощным «Машинным духом» — искусственным интеллектом, созданным Адептус Механикус. Он необходим для помощи в управлении машиной, а в случае гибели экипажа способен управлять транспортёром самостоятельно.\n\n&lt;color=#ffd75d&gt;Экипаж:&lt;/color&gt; Водитель x1, Стрелок x1, Личный состав x6\n&lt;color=#ffd75d&gt;Вооружение:&lt;/color&gt; Спаренные тяжёлые болтеры, Спаренные лазпушки\n&lt;color=#ffd75d&gt;Тип топлива:&lt;/color&gt; Химтопливо\n\nВооружение этого ТС может использовать следующие типы боеприпасов:</BEWH_LandRaider.description>
+
+  <!-- EN: Driver -->
+  <BEWH_LandRaider.properties.roles.0.label>Водитель</BEWH_LandRaider.properties.roles.0.label>
+  <!-- EN: Lascannons gunner -->
+  <BEWH_LandRaider.properties.roles.1.label>Стрелок лазпушек</BEWH_LandRaider.properties.roles.1.label>
+  <!-- EN: Personnel -->
+  <BEWH_LandRaider.properties.roles.2.label>Личный состав</BEWH_LandRaider.properties.roles.2.label>
+  <!-- EN: Engine -->
+  <BEWH_LandRaider.components.0.label>Двигатель</BEWH_LandRaider.components.0.label>
+  <!-- EN: Left Track -->
+  <BEWH_LandRaider.components.1.label>Левая гусеничная цепь</BEWH_LandRaider.components.1.label>
+  <!-- EN: Right Track -->
+  <BEWH_LandRaider.components.2.label>Правая гусеничная цепь</BEWH_LandRaider.components.2.label>
+  <!-- EN: Front Left Drive Sprocket -->
+  <BEWH_LandRaider.components.3.label>Левое направляющее колесо</BEWH_LandRaider.components.3.label>
+  <!-- EN: Front Right Drive Sprocket -->
+  <BEWH_LandRaider.components.4.label>Правое направляющее колесо</BEWH_LandRaider.components.4.label>
+  <!-- EN: Back Left Drive Sprocket -->
+  <BEWH_LandRaider.components.5.label>Левый ведущий каток</BEWH_LandRaider.components.5.label>
+  <!-- EN: Back Right Drive Sprocket -->
+  <BEWH_LandRaider.components.6.label>Правый ведущий каток</BEWH_LandRaider.components.6.label>
+  <!-- EN: Gearbox -->
+  <BEWH_LandRaider.components.7.label>Коробка передач</BEWH_LandRaider.components.7.label>
+  <!-- EN: Front Armor Plating -->
+  <BEWH_LandRaider.components.8.label>Передняя бронепанель</BEWH_LandRaider.components.8.label>
+  <!-- EN: Left Armor Plating -->
+  <BEWH_LandRaider.components.9.label>Левая бронепанель</BEWH_LandRaider.components.9.label>
+  <!-- EN: Right Armor Plating -->
+  <BEWH_LandRaider.components.10.label>Правая бронепанель</BEWH_LandRaider.components.10.label>
+  <!-- EN: Rear Armor Plating -->
+  <BEWH_LandRaider.components.11.label>Задняя бронепанель</BEWH_LandRaider.components.11.label>
+  <!-- EN: Fuel Tank -->
+  <BEWH_LandRaider.components.12.label>Топливный бак</BEWH_LandRaider.components.12.label>
+  <!-- EN: Control Panel -->
+  <BEWH_LandRaider.components.13.label>Приборная панель</BEWH_LandRaider.components.13.label>
+  <!-- EN: Steering system -->
+  <BEWH_LandRaider.components.14.label>Рулевое устройство</BEWH_LandRaider.components.14.label>
+  <!-- EN: Roof -->
+  <BEWH_LandRaider.components.15.label>Крыша</BEWH_LandRaider.components.15.label>
+  
+  <!-- EN: Twin Bolters -->
+  <BEWH_LandRaider.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Спаренные болтеры</BEWH_LandRaider.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Left Cannon -->
+  <BEWH_LandRaider.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Левая лазпушка</BEWH_LandRaider.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: Right Cannon -->
+  <BEWH_LandRaider.comps.CompVehicleTurrets.turrets.2.gizmoLabel>Правая лазпушка</BEWH_LandRaider.comps.CompVehicleTurrets.turrets.2.gizmoLabel>
+  
+</LanguageData>

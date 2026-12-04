@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Select Target.\n\nFire for effect -->
+  <BEWH_Annihilator_MainCannon.gizmoDescription>Выбрать цель.\n\nВыстрелить.</BEWH_Annihilator_MainCannon.gizmoDescription>
+  <!-- EN: Stormbringer cannon -->
+  <BEWH_Annihilator_MainCannon.label>лазпушка «Буревестник»</BEWH_Annihilator_MainCannon.label>
+  <!-- EN: Typically mounted as the twin-linked unit on the Predator Annihilator tanks, the Stormbringer lascannon is a devastating energy weapon known for its ability to unleash a torrent of searing energy capable of obliterating heavily armored targets with pinpoint precision. -->
+  <BEWH_Annihilator_MainCannon.description>Typically mounted as the twin-linked unit on the Predator Annihilator tanks, the Stormbringer lascannon is a devastating energy weapon known for its ability to unleash a torrent of searing energy capable of obliterating heavily armored targets with pinpoint precision.</BEWH_Annihilator_MainCannon.description>
+  <!-- EN: Burst -->
+  <BEWH_Annihilator_MainCannon.fireModes.0.label>стрельба очередями</BEWH_Annihilator_MainCannon.fireModes.0.label>
+  <!-- EN: Single Shot -->
+  <BEWH_Annihilator_MainCannon.fireModes.1.label>стрельба одиночными выстрелами</BEWH_Annihilator_MainCannon.fireModes.1.label>
+</LanguageData>

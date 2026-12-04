@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A power pack for Astartes Vehicles lascannons. -->
+  <BEWH_Ammo_NcfcLascannonPowerPack.description>Блок питания для лазпушек транспортных средств Астартес.</BEWH_Ammo_NcfcLascannonPowerPack.description>
+  <!-- EN: lascannon power pack -->
+  <BEWH_Ammo_NcfcLascannonPowerPack.label>аккумулятор лазпушки</BEWH_Ammo_NcfcLascannonPowerPack.label>
+  <!-- EN: laser beam -->
+  <BEWH_Bullet_NcfcLascannon.label>лазерный луч</BEWH_Bullet_NcfcLascannon.label>
+  
+</LanguageData>

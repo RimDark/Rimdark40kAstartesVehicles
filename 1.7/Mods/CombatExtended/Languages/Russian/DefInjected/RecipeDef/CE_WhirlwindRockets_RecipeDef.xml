@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make Whirlwind (HE) missiles x12 -->
+  <BEWH_MakeAmmo_WhirlwindRocket_HE.label>изготовить ракеты «Возмездие» x12</BEWH_MakeAmmo_WhirlwindRocket_HE.label>
+  <!-- EN: Craft 12 Whirlwind (HE) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_HE.description>Изготовить 12 ракет «Возмездие».</BEWH_MakeAmmo_WhirlwindRocket_HE.description>
+  <!-- EN: Making Whirlwind (HE) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_HE.jobString>Изготавливает ракеты «Возмездие»</BEWH_MakeAmmo_WhirlwindRocket_HE.jobString>
+  
+  <!-- EN: make Whirlwind (INC) missiles x12 -->
+  <BEWH_MakeAmmo_WhirlwindRocket_INC.label>изготовить зажигательные ракеты «Кастелян» x12</BEWH_MakeAmmo_WhirlwindRocket_INC.label>
+  <!-- EN: Craft 12 Whirlwind (INC) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_INC.description>Изготовить 12 зажигательных ракет «Кастелян».</BEWH_MakeAmmo_WhirlwindRocket_INC.description>
+  <!-- EN: Making Whirlwind (INC) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_INC.jobString>Изготавливает зажигательные ракеты «Кастелян»</BEWH_MakeAmmo_WhirlwindRocket_INC.jobString>
+  
+  <!-- EN: make Whirlwind (DEP) missiles x12 -->
+  <BEWH_MakeAmmo_WhirlwindRocket_DEP.label>изготовить ракеты-развёртыватели «Кастелян» x12</BEWH_MakeAmmo_WhirlwindRocket_DEP.label>
+  <!-- EN: Craft 12 Whirlwind (DEP) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_DEP.description>Изготовить 12 ракет-развёртывателей «Кастелян».</BEWH_MakeAmmo_WhirlwindRocket_DEP.description>
+  <!-- EN: Making Whirlwind (DEP) missiles. -->
+  <BEWH_MakeAmmo_WhirlwindRocket_DEP.jobString>Изготавливает ракеты-развёртыватели «Кастелян»</BEWH_MakeAmmo_WhirlwindRocket_DEP.jobString>
+  
+</LanguageData>

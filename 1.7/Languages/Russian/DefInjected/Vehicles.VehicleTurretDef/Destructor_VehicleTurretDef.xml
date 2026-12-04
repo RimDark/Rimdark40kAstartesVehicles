@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Select Target.\n\nFire for effect -->
+  <BEWH_Destructor_MainCannon.gizmoDescription>Выбрать цель.\n\nВыстрелить.</BEWH_Destructor_MainCannon.gizmoDescription>
+  
+  <!-- EN: Autocannon -->
+  <BEWH_Destructor_MainCannon.label>автопушка</BEWH_Destructor_MainCannon.label>
+  <!-- EN: Syrtis Pattern Autocannon, which includes an automated ammunition feeder, muzzle flash suppressor, and discharge extractor. -->
+  <BEWH_Destructor_MainCannon.description>Скорострельное орудие, близкое по строению к тяжёлым стабберам, однако ведущее огонь крупнокалиберными снарядами бронебойно-разрывного действия.</BEWH_Destructor_MainCannon.description>
+  
+  
+  <!-- EN: Select Target.\n\nFire for effect -->
+  <BEWH_HeavyBolter_left.gizmoDescription>Выбрать цель.\n\nВыстрелить.</BEWH_HeavyBolter_left.gizmoDescription>
+  
+  <!-- EN: Heavy bolter -->
+  <BEWH_HeavyBolter_left.label>тяжёлый болтер</BEWH_HeavyBolter_left.label>
+  <!-- EN: The Heavy Bolter is a highly effective weapon utilized for anti-infantry and fire support roles. Based on the same principles and technology as the standard bolter, the Heavy Bolter fires larger and more powerful bolts, while also having a greater ammunition capacity and a higher rate of fire. -->
+  <BEWH_HeavyBolter_left.description>Тяжёлый болтер — это высокоэффективное оружие, используемое для борьбы с пехотой и огневой поддержки. В сравнении с обычным болтером, это оружие стреляет более крупными и мощными болтами, а также имеет большую ёмкость боеприпасов и темп стрельбы.</BEWH_HeavyBolter_left.description>
+  <!-- EN: Burst -->
+  <BEWH_HeavyBolter_left.fireModes.0.label>стрельба очередями</BEWH_HeavyBolter_left.fireModes.0.label>
+  <!-- EN: Single Shot -->
+  <BEWH_HeavyBolter_left.fireModes.1.label>стрельба одиночными выстрелами</BEWH_HeavyBolter_left.fireModes.1.label>
+  
+  
+  <!-- EN: Select Target.\n\nFire for effect -->
+  <BEWH_HeavyBolter_right.gizmoDescription>Выбрать цель.\n\nВыстрелить.</BEWH_HeavyBolter_right.gizmoDescription>
+  
+  <!-- EN: Heavy bolter -->
+  <BEWH_HeavyBolter_right.label>тяжёлый болтер</BEWH_HeavyBolter_right.label>
+  <!-- EN: The Heavy Bolter is a highly effective weapon utilized for anti-infantry and fire support roles. Based on the same principles and technology as the standard bolter, the Heavy Bolter fires larger and more powerful bolts, while also having a greater ammunition capacity and a higher rate of fire. -->
+  <BEWH_HeavyBolter_right.description>Тяжёлый болтер — это высокоэффективное оружие, используемое для борьбы с пехотой и огневой поддержки. В сравнении с обычным болтером, это оружие стреляет более крупными и мощными болтами, а также имеет большую ёмкость боеприпасов и темп стрельбы.</BEWH_HeavyBolter_right.description>
+  <!-- EN: Burst -->
+  <BEWH_HeavyBolter_right.fireModes.0.label>стрельба очередями</BEWH_HeavyBolter_right.fireModes.0.label>
+  <!-- EN: Single Shot -->
+  <BEWH_HeavyBolter_right.fireModes.1.label>стрельба одиночными выстрелами</BEWH_HeavyBolter_right.fireModes.1.label>
+</LanguageData>

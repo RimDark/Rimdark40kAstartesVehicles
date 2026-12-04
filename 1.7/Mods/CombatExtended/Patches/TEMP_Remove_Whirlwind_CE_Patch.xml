@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <!-- Remove Whirlwind VehiclePawn, Buildable and VehicleTurret-->
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/Vehicles.VehicleBuildDef[defName="BEWH_WhirlwindBluePrint"]</xpath>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/Vehicles.VehicleDef[defName="BEWH_Whirlwind"]</xpath>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/Vehicles.VehicleTurretDef[defName="BEWH_Whirlwind_MainTurret"]</xpath>
+    </Operation>
+
+
+    <!-- Remove whirlwind's ammo and projectiles -->
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingCategoryDef[defName="BEWH_Missiles"]</xpath>
+    </Operation>
+
+<!--     <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="BEWH_Missiles"]</xpath>
+    </Operation> -->
+
+<!--     <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="BEWH_Missiles_Makeable"]</xpath>
+    </Operation> -->
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="BEWH_HE_Rocket"]</xpath>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="BEWH_Whirlwind_projectile_HE"]</xpath>
+    </Operation>
+
+</Patch>

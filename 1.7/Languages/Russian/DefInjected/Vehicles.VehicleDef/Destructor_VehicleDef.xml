@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Predator Destructor -->
+  <BEWH_Destructor.label>«Хищник-Разрушитель»</BEWH_Destructor.label>
+  <!-- EN: The Predator Destructor, commonly known simply as the "Predator", is the most commonly used main battle tank in the Imperium of Man. This tank is a heavily armed and armored version of the Rhino APC. The most common variant of the Predator utilized by the Space Marines is the Predator Destructor. Its long-barrel Syrtis Pattern Autocannon, also known as the 'Predator Cannon', makes it highly effective against infantry targets.\n\n&lt;color=#ffd75d&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1\n&lt;color=#ffd75d&gt;Armament: &lt;/color&gt;Autocannon x1, Heavy bolter x2\n&lt;color=#ffd75d&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <BEWH_Destructor.description>Этот тяжеловооруженный и бронированный вариант БТР «Носорог» — самый распространённый тип «Хищника», используемый Адептус Астартес. Он оснащён длинноствольной автопушкой, отличающейся высокой эффективностью против пехоты.\n\n&lt;color=#ffd75d&gt;Экипаж:&lt;/color&gt; Водитель x1, Стрелок x1\n&lt;color=#ffd75d&gt;Вооружение: &lt;/color&gt;Автопушка x1, Тяжёлый болтер x2\n&lt;color=#ffd75d&gt;Тип топлива:&lt;/color&gt; Химтопливо</BEWH_Destructor.description>
+
+  <!-- EN: Driver -->
+  <BEWH_Destructor.properties.roles.0.label>Водитель</BEWH_Destructor.properties.roles.0.label>
+  <!-- EN: Gunner -->
+  <BEWH_Destructor.properties.roles.1.label>Стрелок</BEWH_Destructor.properties.roles.1.label>
+  <!-- EN: ATCR Engine I -->
+  <BEWH_Destructor.components.0.label>Двигатель I</BEWH_Destructor.components.0.label>
+  <!-- EN: ATCR Engine II -->
+  <BEWH_Destructor.components.1.label>Двигатель II</BEWH_Destructor.components.1.label>
+  <!-- EN: Left Track -->
+  <BEWH_Destructor.components.2.label>Левая гусеничная цепь</BEWH_Destructor.components.2.label>
+  <!-- EN: Right Track -->
+  <BEWH_Destructor.components.3.label>Правая гусеничная цепь</BEWH_Destructor.components.3.label>
+  <!-- EN: Front Left Drive Sprocket -->
+  <BEWH_Destructor.components.4.label>Левое направляющее колесо</BEWH_Destructor.components.4.label>
+  <!-- EN: Front Right Drive Sprocket -->
+  <BEWH_Destructor.components.5.label>Правое направляющее колесо</BEWH_Destructor.components.5.label>
+  <!-- EN: Back Left Drive Sprocket -->
+  <BEWH_Destructor.components.6.label>Левый ведущий каток</BEWH_Destructor.components.6.label>
+  <!-- EN: Back Right Drive Sprocket -->
+  <BEWH_Destructor.components.7.label>Правый ведущий каток</BEWH_Destructor.components.7.label>
+  <!-- EN: Gearbox -->
+  <BEWH_Destructor.components.8.label>Коробка передач</BEWH_Destructor.components.8.label>
+  <!-- EN: Front Armor Plating -->
+  <BEWH_Destructor.components.9.label>Передняя бронепанель</BEWH_Destructor.components.9.label>
+  <!-- EN: Left Armor Plating -->
+  <BEWH_Destructor.components.10.label>Левая бронепанель</BEWH_Destructor.components.10.label>
+  <!-- EN: Right Armor Plating -->
+  <BEWH_Destructor.components.11.label>Правая бронепанель</BEWH_Destructor.components.11.label>
+  <!-- EN: Rear Armor Plating -->
+  <BEWH_Destructor.components.12.label>Задняя бронепанель</BEWH_Destructor.components.12.label>
+  <!-- EN: Fuel Tanks -->
+  <BEWH_Destructor.components.13.label>Топливные баки</BEWH_Destructor.components.13.label>
+  <!-- EN: Control Panel -->
+  <BEWH_Destructor.components.14.label>Приборная панель</BEWH_Destructor.components.14.label>
+  <!-- EN: Steering system -->
+  <BEWH_Destructor.components.15.label>Рулевое устройство</BEWH_Destructor.components.15.label>
+  <!-- EN: Roof -->
+  <BEWH_Destructor.components.16.label>Крыша</BEWH_Destructor.components.16.label>
+  
+  <!-- EN: Destructor Autocannon -->
+  <BEWH_Destructor.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Автопушка</BEWH_Destructor.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Left Heavy Bolter -->
+  <BEWH_Destructor.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Левый тяжёлый болтер</BEWH_Destructor.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: Right Heavy Bolter -->
+  <BEWH_Destructor.comps.CompVehicleTurrets.turrets.2.gizmoLabel>Правый тяжёлый болтер</BEWH_Destructor.comps.CompVehicleTurrets.turrets.2.gizmoLabel>
+</LanguageData>

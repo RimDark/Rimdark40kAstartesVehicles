@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make lascannon power pack x40 -->
+  <BEWH_MakeAmmo_NcfcLascannonPowerPack.label>изготовить аккумуляторы лазпушки x40</BEWH_MakeAmmo_NcfcLascannonPowerPack.label>
+  <!-- EN: Craft 40 lascannon batteries. -->
+  <BEWH_MakeAmmo_NcfcLascannonPowerPack.description>Изготовить 40 аккумуляторов для лазпушки.</BEWH_MakeAmmo_NcfcLascannonPowerPack.description>
+  <!-- EN: Making lascannon power pack. -->
+  <BEWH_MakeAmmo_NcfcLascannonPowerPack.jobString>Изготавливает аккумуляторы лазпушки</BEWH_MakeAmmo_NcfcLascannonPowerPack.jobString>
+  
+</LanguageData>

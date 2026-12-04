@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- EN: Predator Annihilator -->
+  <BEWH_Annihilator.label>«Хищник-Аннигилятор»</BEWH_Annihilator.label>
+  <!-- EN: The Predator Annihilator is a variant of the basic Predator Destructor tank used by the Space Marine Chapters. This pattern was first introduced in the 36th Millennium as a dedicated tank killer. The Annihilator is equipped with turret-mounted twin-linked Stormbringer lascannons, as opposed to the basic autocannon of the Predator Destructor.\n\n&lt;color=#ffd75d&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1\n&lt;color=#ffd75d&gt;Armament: &lt;/color&gt;Storm Bolter x1, Stormbringer Cannon x1\n&lt;color=#ffd75d&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <BEWH_Annihilator.description>«Хищник-Аннигилятор» — более поздний вариант «Хищника», обладающий усиленной противотанковой огневой мощью. Он играет роль тяжелобронированного мобильного охотника на танки в соединениях Адептус Астартес. «Хищник-Аннигилятор» оснащён спаренной лазпушкой «Буревестник», размещённой на башне.\n\n&lt;color=#ffd75d&gt;Экипаж:&lt;/color&gt; Водитель x1, Стрелок x1\n&lt;color=#ffd75d&gt;Вооружение: &lt;/color&gt;Шторм-болтер x1, Спаренная лазпушка «Буревестник» x1\n&lt;color=#ffd75d&gt;Тип топлива:&lt;/color&gt; Химтопливо</BEWH_Annihilator.description>
+
+  <!-- EN: Driver -->
+  <BEWH_Annihilator.properties.roles.0.label>Водитель</BEWH_Annihilator.properties.roles.0.label>
+  <!-- EN: Gunner -->
+  <BEWH_Annihilator.properties.roles.1.label>Стрелок</BEWH_Annihilator.properties.roles.1.label>
+  <!-- EN: ATCR Engine I -->
+  <BEWH_Annihilator.components.0.label>Двигатель I</BEWH_Annihilator.components.0.label>
+  <!-- EN: ATCR Engine II -->
+  <BEWH_Annihilator.components.1.label>Двигатель II</BEWH_Annihilator.components.1.label>
+  <!-- EN: Left Track -->
+  <BEWH_Annihilator.components.2.label>Левая гусеничная цепь</BEWH_Annihilator.components.2.label>
+  <!-- EN: Right Track -->
+  <BEWH_Annihilator.components.3.label>Правая гусеничная цепь</BEWH_Annihilator.components.3.label>
+  <!-- EN: Front Left Drive Sprocket -->
+  <BEWH_Annihilator.components.4.label>Левое направляющее колесо</BEWH_Annihilator.components.4.label>
+  <!-- EN: Front Right Drive Sprocket -->
+  <BEWH_Annihilator.components.5.label>Правое направляющее колесо</BEWH_Annihilator.components.5.label>
+  <!-- EN: Back Left Drive Sprocket -->
+  <BEWH_Annihilator.components.6.label>Левый ведущий каток</BEWH_Annihilator.components.6.label>
+  <!-- EN: Back Right Drive Sprocket -->
+  <BEWH_Annihilator.components.7.label>Правый ведущий каток</BEWH_Annihilator.components.7.label>
+  <!-- EN: Gearbox -->
+  <BEWH_Annihilator.components.8.label>Коробка передач</BEWH_Annihilator.components.8.label>
+  <!-- EN: Front Armor Plating -->
+  <BEWH_Annihilator.components.9.label>Передняя бронепанель</BEWH_Annihilator.components.9.label>
+  <!-- EN: Left Armor Plating -->
+  <BEWH_Annihilator.components.10.label>Левая бронепанель</BEWH_Annihilator.components.10.label>
+  <!-- EN: Right Armor Plating -->
+  <BEWH_Annihilator.components.11.label>Правая бронепанель</BEWH_Annihilator.components.11.label>
+  <!-- EN: Rear Armor Plating -->
+  <BEWH_Annihilator.components.12.label>Задняя бронепанель</BEWH_Annihilator.components.12.label>
+  <!-- EN: Fuel Tanks -->
+  <BEWH_Annihilator.components.13.label>Топливные баки</BEWH_Annihilator.components.13.label>
+  <!-- EN: Control Panel -->
+  <BEWH_Annihilator.components.14.label>Приборная панель</BEWH_Annihilator.components.14.label>
+  <!-- EN: Steering system -->
+  <BEWH_Annihilator.components.15.label>Рулевое устройство</BEWH_Annihilator.components.15.label>
+  <!-- EN: Roof -->
+  <BEWH_Annihilator.components.16.label>Крыша</BEWH_Annihilator.components.16.label>
+  
+  <!-- EN: Stormbringer Cannon -->
+  <BEWH_Annihilator.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Лазпушка «Буревестник»</BEWH_Annihilator.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Storm Bolter -->
+  <BEWH_Annihilator.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Шторм-болтер</BEWH_Annihilator.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+</LanguageData>
