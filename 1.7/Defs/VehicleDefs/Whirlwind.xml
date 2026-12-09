@@ -580,7 +580,7 @@
 		<ammunition>
 			<thingDefs>
 				<li>BEWH_HE_Rocket</li>
-				<!-- <li>BEWH_INC_Rocket</li> -->
+				<li>BEWH_INC_Rocket</li>
 				<li>BEWH_Minefield_Rocket</li>
 			</thingDefs>
 		</ammunition>

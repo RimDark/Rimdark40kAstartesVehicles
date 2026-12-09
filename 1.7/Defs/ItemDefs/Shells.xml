@@ -82,9 +82,7 @@
       </costList>
     </costListForDifficulty>
     <recipeMaker>
-      <researchPrerequisite>
-        <li>BEWH_WhirlwindResearch</li>
-      </researchPrerequisite>
+      <researchPrerequisite>BEWH_WhirlwindResearch</researchPrerequisite>
     </recipeMaker>
   </ThingDef>
 
@@ -115,7 +113,7 @@
 
   <!-- Whirlwind INC Missile -->
 
-<!--   <ThingDef ParentName="BEWH_Missiles_Makeable">
+<ThingDef ParentName="BEWH_Missiles_Makeable">
     <defName>BEWH_INC_Rocket</defName>
     <label>incendiary Castellan missile</label>
     <description>Instead of a fragmentation charge, incendiary Castellan missiles are equipped with a volatile chemical warhead that covers the target area in scorching flames. This type of a missile is commonly used against enemies inside structures that are protected from fragmentation blasts. Even if the enemies inside the attacked structure are not burned to death, most will succumb to the after vapors, which kill them from the inside out.</description>
@@ -146,9 +144,7 @@
       </costList>
     </costListForDifficulty>
     <recipeMaker>
-      <researchPrerequisite>
-        <li>BEWH_WhirlwindResearch</li>
-      </researchPrerequisite>
+      <researchPrerequisite>BEWH_CastellanMissiles</researchPrerequisite>
     </recipeMaker>
   </ThingDef>
 
@@ -208,7 +204,7 @@
       <shaderType>Transparent</shaderType>
       <texPath>Things/Filth/FlammableBile</texPath>
     </graphicData>
-  </ThingDef> -->
+  </ThingDef>
 
   <!--Whirlwind minefield Missile-->
 
@@ -245,9 +241,7 @@
       </costList>
     </costListForDifficulty>
     <recipeMaker>
-      <researchPrerequisite>
-        <li>BEWH_WhirlwindResearch</li>
-      </researchPrerequisite>
+      <researchPrerequisite>BEWH_CastellanMissiles</researchPrerequisite>
     </recipeMaker>
   </ThingDef>
 
